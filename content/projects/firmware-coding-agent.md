@@ -4,13 +4,12 @@ summary: A coding agent for C firmware, tested by compiling its code against the
 result: 1,300+ automated tests, and 21 of 23 planted bugs caught
 stack: TypeScript, Python, LLM APIs, tree-sitter, gcc, Docker
 kind: case
+diagram: firmware-agent
 order: 2
 ---
 ## Problem
 
 A firmware team wanted a coding agent whose C code really compiles against their SDK. They also needed measurements to prove it.
-
-{{diagram:firmware-agent}}
 
 ## Approach
 

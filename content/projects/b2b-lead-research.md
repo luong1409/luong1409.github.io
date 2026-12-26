@@ -4,13 +4,12 @@ summary: Finds the right decision-makers at target companies and fills in missin
 result: Better lead coverage and more effective outreach
 stack: Python, LangGraph, LangChain, LangSmith, AWS Bedrock, n8n
 kind: case
+diagram: lead-research
 order: 3
 ---
 ## Problem
 
 A marketing team needed to reach the right decision-makers at its target companies. Finding them by hand took hours of research.
-
-{{diagram:lead-research}}
 
 ## Approach
 

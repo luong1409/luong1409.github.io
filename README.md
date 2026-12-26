@@ -30,11 +30,17 @@ date: 2026-12-26
 The text. {{diagram:four-failures}} places a drawing from content/diagrams.
 ```
 
-Projects work the same way in `content/projects/`.
+A drawing can have a second version for narrow screens: `four-failures-phone.svg` is shown on phones in place of `four-failures.svg`. The optional `pass`, `fail` and `picture` lines, as in the first post, draw the squares in the post's header.
+
+Projects work the same way in `content/projects/`. Their `diagram` line names the drawing beside the text.
 
 ## The demo
 
-The demo page replays recorded runs of a support agent on made-up shop data. It needs no server and no API key. The runs are in `src/demo/runs/`.
+The demo page replays recorded runs of a support agent on made-up shop data. It needs no server and no API key. The runs are in `src/demo/runs/`. Each case has its own address, such as `/demo/#split-refund`.
+
+## Look
+
+All styles are in `src/app/site.css`. The page icon is `src/app/icon.svg`, and the link preview is `src/app/opengraph-image.png`, a picture of the home page. Replace it if the first screen changes.
 
 ## Stack
 

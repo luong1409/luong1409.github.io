@@ -4,14 +4,13 @@ summary: A working support agent on sample data, with every test run open to rea
 result: 23 of 31 cases passed at first, 30 after the fix
 stack: TypeScript, Next.js, React, Postgres (PGlite), Zod
 kind: showcase
+diagram: showcase
 order: 4
 interactive: showcase-architecture
 ---
 ## What it shows
 
 This project covers the three parts of an AI product: a frontend, a backend, and an agent with an evaluation run. The shop, its customers and its orders are made up. The agent's runs are real.
-
-{{diagram:showcase}}
 
 ## How it works
 

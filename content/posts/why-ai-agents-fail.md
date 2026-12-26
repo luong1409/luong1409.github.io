@@ -2,6 +2,9 @@
 title: Your AI agent failed. Read the run before you fix the prompt
 summary: I tested a small support agent on real runs. Half of the first failures were my mistakes, and a later one paid out $420 of sample money.
 date: 2026-12-26
+pass: 24
+fail: 4
+picture: The first run: 24 of 28 cases passed every time, 4 did not
 ---
 When an AI agent gets something wrong, the usual reaction is to add a line to its prompt. That is a guess. You can find out instead: give the agent a set of cases, record every step, and read the ones that fail.
 

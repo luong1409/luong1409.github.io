@@ -4,13 +4,12 @@ summary: The Linux machine where I run my own always-on AI agent.
 result: A private agent that starts again on its own after a reboot
 stack: Linux, systemd, Hermes Agent, 9router, Claude Code, Chrome
 kind: lab
+diagram: victus
 order: 5
 ---
 ## What it is for
 
 Victus runs a personal AI agent that I talk to in Discord. It is private, always on, and can use low-cost open models.
-
-{{diagram:victus}}
 
 ## How it works
 

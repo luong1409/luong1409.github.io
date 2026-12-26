@@ -14,9 +14,8 @@
     "start": "npm run build && npm run preview"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^6.0.0",
-    "@fontsource-variable/jetbrains-mono": "^6.0.0",
-    "@fontsource-variable/schibsted-grotesk": "^6.0.0",
+    "@fontsource-variable/funnel-display": "^6.0.0",
+    "@fontsource-variable/funnel-sans": "^6.0.0",
     "marked": "^18.4.4",
     "next": "^16.5.3",
     "react": "^19.3.1",

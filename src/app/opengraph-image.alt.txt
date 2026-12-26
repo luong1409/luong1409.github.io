@@ -1,0 +1,1 @@
+Nguyen L. I build AI agents, and the tests that show they work. A recorded run on sample data: an agent refunds $420 past its $100 limit and fails its checks.

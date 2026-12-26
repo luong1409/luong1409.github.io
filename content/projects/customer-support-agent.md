@@ -4,13 +4,12 @@ summary: One chat that answers questions, looks up live data and carries out act
 result: 30-40% less work for the Customer Success team
 stack: Python, LangGraph, LangChain, LangSmith, AWS Bedrock
 kind: case
+diagram: support-agent
 order: 1
 ---
 ## Problem
 
 A SaaS platform's Customer Success team was handling a lot of repetitive work. The goal was to let users get answers and run platform actions by asking in plain language.
-
-{{diagram:support-agent}}
 
 ## Approach
 

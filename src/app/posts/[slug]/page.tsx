@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { Hire } from "@/components/Hire";
-import { longDate, posts } from "@/lib/content";
+import Link from "next/link";
+import { Pegs } from "@/components/Peg";
+import { headings, longDate, minutes, posts } from "@/lib/content";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => posts().map(({ slug }) => ({ slug }));
@@ -16,12 +17,14 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 export default async function Post(props: Props) {
   const p = await find(props);
   return (
-    <>
-      <article>
-        <header className="page-head"><h1>{p.title}</h1><p className="lead">{p.summary}</p>{p.date && <time dateTime={p.date}>{longDate(p.date)}</time>}</header>
-        <div className="prose" dangerouslySetInnerHTML={{ __html: p.html }} />
-      </article>
-      <Hire />
-    </>
+    <article className="case">
+      <header className="top coral"><div className="txt"><h1>{p.title}</h1><p>{p.summary}</p><p className="when"><time dateTime={p.date}>{longDate(p.date!)}</time>, {minutes(p.html)} min read</p></div>
+        {p.pass && <div><Pegs pass={Number(p.pass)} fail={Number(p.fail)} label={p.picture!} /><p className="when">{p.picture}</p></div>}</header>
+      <div className="sheet">
+        <nav className="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ol>{headings(p.html).map((h) => <li key={h.id}><a href={`#${h.id}`}>{h.text}</a></li>)}</ol></nav>
+        <div className="prose long" dangerouslySetInnerHTML={{ __html: p.html }} />
+      </div>
+      <Link className="next" href="/demo/#split-refund"><span>Try it</span><strong>Open the runs from this post</strong></Link>
+    </article>
   );
 }

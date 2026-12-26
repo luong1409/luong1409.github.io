@@ -5,7 +5,7 @@ import { extname, join, normalize } from "node:path";
 
 const root = join(import.meta.dirname, "../out");
 const port = Number(process.env.PORT ?? 4000);
-const types = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml", ".woff2": "font/woff2", ".txt": "text/plain", ".xml": "application/xml" };
+const types = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml", ".woff2": "font/woff2", ".png": "image/png", ".txt": "text/plain", ".xml": "application/xml" };
 
 if (!existsSync(root)) { console.error("Nothing to serve yet. Run: npm run build"); process.exit(1); }
 createServer((req, res) => {
