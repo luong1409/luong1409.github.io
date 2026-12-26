@@ -28,6 +28,6 @@ export const services = [
 export const moreWork = [
   { num: "12 s to 1 s", title: "Hybrid RAG knowledge base and ticket triage", text: "Search on PostgreSQL that merges semantic and full-text results, plus a check that lists what a ticket is missing before engineers see it. Cached results return in about 1 second instead of 12." },
   { num: "70%", title: "Marketing newsletter automation", text: "News search, summaries and a first draft, leaving the team the final review. About 70% less effort." },
-  { num: "80%+", title: "Website demo builder for sales", text: "An LLM reads a page's structure and places the company's components in it, live in customer meetings. Finds and replaces the right elements 80%+ of the time." },
+  { num: "95%+", title: "Website demo builder for sales", text: "An LLM reads a page's structure and places the company's components in it, live in customer meetings. Finds the right place in over 95% of pages that load. Removing works 80-90% of the time, inserting 70-80%." },
   { num: "90%", title: "Product categorization", text: "Sorts raw product titles into category levels with 90% accuracy. Two weeks of manual work became less than one hour." },
 ];
