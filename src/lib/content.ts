@@ -28,6 +28,7 @@ function read(folder: string, file: string): Entry {
   const html = (marked.parse(body, { async: false }) as string)
     .replace(/<h2>(.*?)<\/h2>/g, (_, t: string) => `<h2 id="${anchor(t)}">${t}</h2>`)
     .replace(/<p>\{\{diagram:([\w-]+)\}\}<\/p>/g, (_, name: string) => `<figure class="diagram">${diagram(name)}</figure>`);
+  if (meta.tools) meta.toolsHtml = marked.parseInline(meta.toolsText ?? "", { async: false }) as string;
   return { ...meta, slug: file.replace(/\.md$/, ""), html } as Entry;
 }
 

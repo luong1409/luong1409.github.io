@@ -31,6 +31,7 @@ export default async function Project(props: Props) {
           <div className="kit"><h2>Built with</h2><ul>{p.stack!.split(", ").map((s) => <li key={s}>{s}</li>)}</ul></div>
         </aside>
       </div>
+      {p.tools && <section className="tools"><h2>What it is built with</h2><p dangerouslySetInnerHTML={{ __html: p.toolsHtml! }} /><figure className="diagram" dangerouslySetInnerHTML={{ __html: diagram(p.tools) }} /></section>}
       <Link className={`next ${tone[next.slug]}`} href={`/projects/${next.slug}/`}><span>Next project</span><strong>{next.title}<Arrow /></strong></Link>
     </article>
   );

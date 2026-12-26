@@ -5,6 +5,8 @@ result: 23 of 31 cases passed at first, 30 after the fix
 stack: TypeScript, Next.js, React, Postgres (PGlite), Zod
 kind: showcase
 diagram: showcase
+tools: demo-stack
+toolsText: You type a message in the page. The server checks it and hands it to the agent, which asks the Claude model what to do next. The 31 test cases go through the same agent, so the test shows how it really behaves.
 order: 4
 interactive: showcase-architecture
 ---

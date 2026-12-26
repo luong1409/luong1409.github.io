@@ -5,6 +5,8 @@ result: Better lead coverage and more effective outreach
 stack: Python, LangGraph, LangChain, LangSmith, AWS Bedrock, n8n
 kind: case
 diagram: lead-research
+tools: leads-stack
+toolsText: The pipeline works through four steps, from a long list of contacts to a short list of people worth writing to. The tools below run those steps, give them a language model, and keep a record of what happened.
 order: 3
 ---
 ## Problem

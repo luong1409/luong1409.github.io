@@ -5,6 +5,8 @@ result: A private agent that starts again on its own after a reboot
 stack: Linux, systemd, Hermes Agent, 9router, Claude Code, Chrome
 kind: lab
 diagram: victus
+tools: victus-stack
+toolsText: I write to the agent in Discord, and it answers from a computer that is always on. A router sits between the agent and four model providers, so I can change the model without changing the agent.
 order: 5
 ---
 ## What it is for
