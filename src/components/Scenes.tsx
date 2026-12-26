@@ -18,7 +18,7 @@ function Router() {
   );
 }
 
-const loop = [["Write", "the agent writes C code"], ["Compile", "against the real SDK, in a container"], ["Judge", "LLM judges score the result"], ["Feed back", "SDK headers and compiler errors"]] as const;
+const loop = [["Write", "the agent writes C code"], ["Check", "against the real SDK headers, in a container"], ["Score", "scripts mark it pass or fail"], ["Fix", "the model gets the headers and the compiler's errors"]] as const;
 function Loop() {
   const [at, setAt] = useState(0);
   const spots = [[150, 36], [264, 150], [150, 264], [36, 150]] as const;

@@ -67,4 +67,4 @@ Each full evaluation was 93 conversations and cost about 11 cents at list price,
 5. Put rules that must never break into code. Use the prompt for judgement.
 6. Run everything again, including the cases that passed.
 
-I used the same approach on a [coding agent for firmware](/projects/firmware-coding-agent/). There, the evaluation showed that most failures came from calls to SDK functions that don't exist, and that told us what to fix.
+I used the same approach on a [coding agent for firmware](/projects/firmware-coding-agent/). There, the evaluation showed that most failures in the first round came from calls to SDK functions that don't exist, and that told us what to fix.
