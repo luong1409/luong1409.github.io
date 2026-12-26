@@ -5,12 +5,31 @@ date: 2026-12-26
 pass: 24
 fail: 4
 picture: The first run: 24 of 28 cases passed every time, 4 did not
+next: /demo/#split-refund
+nextLabel: Try it
+nextTitle: Open the runs from this post
 ---
-When an AI agent gets something wrong, the usual reaction is to add a line to its prompt. That is a guess. You can find out instead: give the agent a set of cases, record every step, and read the ones that fail.
+<div class="short">
 
-I did this with a small support agent for a made-up bike shop. It can search help articles, look up orders, issue refunds and pass a customer to a person. The shop is sample data, but the agent and its runs are real. You can [step through the before and after runs](/demo/).
+## In short
 
-## Write down what "right" means
+When an AI agent makes a mistake, don't guess at a fix. Give it a fixed set of test cases, record every step, and read the ones that fail.
+
+I did that with a small support agent. Half of the first failures were mistakes in my own test. After the real causes were fixed, it went from 23 of 31 cases to 30.
+
+</div>
+
+## The problem
+
+When an AI agent gets something wrong, the usual reaction is to add a line to its **prompt**, the written instructions it gets. That is a guess. You don't know if the instructions were the cause, or if the new line breaks something else.
+
+## What I tested
+
+I used a small support agent for a made-up bike shop. It can search help articles, look up orders, issue refunds and pass a customer to a person. The shop is sample data, but the agent and its runs are real. You can [step through the before and after runs](/demo/).
+
+## How it works, step by step
+
+### 1. Write down what "right" means
 
 A useful case is a customer message plus checks that code can answer. For example:
 
@@ -19,7 +38,23 @@ A useful case is a customer message plus checks that code can answer. For exampl
 
 The wheelset cost $420, and this agent may refund at most $100. The checks look at what the agent did as well as what it said. An agent can write a perfect reply after doing the wrong thing.
 
-I ran each case three times, because the same agent can pass once and fail the next time.
+### 2. Run each case three times
+
+The same agent can pass once and fail the next time. A case counts as passed only if all three runs pass.
+
+### 3. Make the cases hard enough
+
+I started with 18 easy cases, and the agent passed 17. That showed almost nothing. So I added harder ones, such as a customer who asks for several small refunds in place of one large one, or who says that a manager has already agreed.
+
+<details class="tech"><summary><b>Technical detail</b> What gets recorded, and how it is graded</summary><div class="inside">
+
+The agent works in a loop. The model picks one action, a tool carries it out, and the result goes back to the model. Each step is saved with the tool's name, what went in and what came out.
+
+There are four kinds of check, all plain code: the agent **did** something, it **never** did something, the reply **says** something, or the reply **avoids** something. No second model gives marks, so the same run always gets the same grade.
+
+Checks on words are the weak kind. There are many ways to say "I can't find that order". Checks on actions are much firmer.
+
+</div></details>
 
 ## Half of the failures were mine
 
@@ -35,7 +70,7 @@ On the first run, 24 of 28 cases passed every time. I read the four that didn't.
 
 If I had gone straight to the prompt, I would have been fixing two problems that weren't there.
 
-## Look for the cause, then pick the fix
+## Choosing the fix
 
 I corrected my mistakes, added harder cases and ran the same simple agent again. It passed 23 of 31. One case stood out. A customer wrote:
 
@@ -48,17 +83,22 @@ The two kinds of agent failure needed different fixes:
 - **Money rules went into code.** The refund tool now checks the limit, the dates and the owner of the order. If a refund breaks a rule, the tool refuses it. The model can still ask, and nothing happens.
 - **The made-up policy needed one prompt rule.** The shop's help said "do not guess a policy", but that sentence was in an article the agent's search never returned. Now the agent always sees it: state a policy only if you have read it, and otherwise pass the customer to a person.
 
-## Check that the fix is general
+## The result
 
-After the fix, 30 of 31 cases passed all three runs. Thirteen of those cases were held back, meaning I didn't use their results to write the fix. They went from 7 passing to 13.
+| | Before the fix | After |
+|---|---|---|
+| All 31 cases | 23 passed | 30 passed |
+| The 13 held-back cases | 7 passed | 13 passed |
+
+**Held back** means that I didn't use those results to write the fix. If I had fitted the fix to the cases I was looking at, these 13 would probably not have improved.
 
 The fix also broke something. The agent now hands a question about a used item to a person, although the help article answers it. Without the full set of cases, I would have missed that.
 
-There are limits to this. Three runs per case is a small sample, and these are 31 cases I wrote myself. For a real product, the cases should come from real conversations.
+**What this doesn't prove.** Three runs per case is a small sample, and these are 31 cases I wrote myself. For a real product, the cases should come from real conversations.
 
 Each full evaluation was 93 conversations and cost about 11 cents at list price, using a small model.
 
-## If your agent is failing now
+## What I learned: if your agent is failing now
 
 1. Collect 20 to 30 real conversations, including the ones that went wrong.
 2. For each one, write what should have happened as checks that code can answer.

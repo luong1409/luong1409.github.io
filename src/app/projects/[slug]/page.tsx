@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow } from "@/components/Bento";
+import { Body } from "@/components/Body";
 import { Scene } from "@/components/Scenes";
 import { diagram, projects } from "@/lib/content";
 import { map } from "@/lib/runs";
@@ -25,7 +26,7 @@ export default async function Project(props: Props) {
     <article className="case">
       <header className={`top ${tone[p.slug]}`}><div className="txt"><h1>{p.title}</h1><p>{p.summary}</p><p className="res">{p.result}</p></div><Scene slug={p.slug} map={p.kind === "showcase" ? map : []} /></header>
       <div className="read">
-        <div className="prose" dangerouslySetInnerHTML={{ __html: p.html }} />
+        <Body className="prose" html={p.html} />
         <aside>
           <div className="plan"><h2>How it fits together</h2><div dangerouslySetInnerHTML={{ __html: diagram(p.diagram!) }} />{p.interactive && <p><a href={`/diagrams/${p.interactive}.html`}>Open the interactive diagram</a> (best on a wide screen)</p>}</div>
           <div className="kit"><h2>Built with</h2><ul>{p.stack!.split(", ").map((s) => <li key={s}>{s}</li>)}</ul></div>

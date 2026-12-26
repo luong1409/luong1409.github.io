@@ -30,9 +30,15 @@ date: 2026-12-26
 The text. {{diagram:four-failures}} places a drawing from content/diagrams.
 ```
 
-A drawing can have a second version for narrow screens: `four-failures-phone.svg` is shown on phones in place of `four-failures.svg`. The optional `pass`, `fail` and `picture` lines, as in the first post, draw the squares in the post's header.
+A drawing can have a second version for narrow screens: `four-failures-phone.svg` is shown on phones in place of `four-failures.svg`. The optional `pass`, `fail` and `picture` lines, as in the first post, draw the squares in the post's header. `color` sets the header color, and `next`, `nextLabel` and `nextTitle` set the link at the end.
 
 Projects work the same way in `content/projects/`. Their `diagram` line names the drawing beside the text.
+
+Three more things work in both:
+
+- `<div class="short">` around the summary at the top puts it in a box.
+- `<details class="tech"><summary><b>Technical detail</b> Title</summary><div class="inside">` … `</div></details>` folds away a part for technical readers. Leave an empty line before and after the Markdown inside.
+- `{{try:labels}}` on a line of its own places an interactive part. It is in `src/components/Tries.tsx`, and its example is made up.
 
 ## The demo
 

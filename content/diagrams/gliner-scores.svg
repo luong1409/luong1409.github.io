@@ -1,0 +1,35 @@
+<svg viewBox="0 0 760 316" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="gliner-scores-title gliner-scores-desc">
+<title id="gliner-scores-title">The paper&#x27;s average scores</title>
+<desc id="gliner-scores-desc">Average F1 scores from the paper. Finding names: GLiNER-M 0.615, GPT-4o 0.599, GLiNER2 0.590. Sorting texts: GPT-4o 0.84, GLiNER2 0.72, DeBERTa-v3 0.69, GLiClass 0.63.</desc>
+<text x="0" y="14" font-size="16.5" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Finding names</text>
+<text x="0" y="45" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">GLiNER-M (older)</text>
+<rect x="190" y="28" width="490" height="24" rx="8" fill="#eef1f6"/>
+<rect x="190" y="28" width="301.4" height="24" rx="8" fill="#c3cbda"/>
+<text x="690" y="45" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">0.615</text>
+<text x="0" y="77" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">GPT-4o</text>
+<rect x="190" y="60" width="490" height="24" rx="8" fill="#eef1f6"/>
+<rect x="190" y="60" width="293.5" height="24" rx="8" fill="#c3cbda"/>
+<text x="690" y="77" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">0.599</text>
+<text x="0" y="109" font-size="14.5" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">GLiNER2</text>
+<rect x="190" y="92" width="490" height="24" rx="8" fill="#eef1f6"/>
+<rect x="190" y="92" width="289.1" height="24" rx="8" fill="#ffc93f" stroke="#16203a" stroke-width="1.4"/>
+<text x="690" y="109" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">0.590</text>
+<text x="0" y="148" font-size="16.5" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Sorting texts</text>
+<text x="0" y="179" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">GPT-4o</text>
+<rect x="190" y="162" width="490" height="24" rx="8" fill="#eef1f6"/>
+<rect x="190" y="162" width="411.6" height="24" rx="8" fill="#c3cbda"/>
+<text x="690" y="179" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">0.84</text>
+<text x="0" y="211" font-size="14.5" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">GLiNER2</text>
+<rect x="190" y="194" width="490" height="24" rx="8" fill="#eef1f6"/>
+<rect x="190" y="194" width="352.8" height="24" rx="8" fill="#ffc93f" stroke="#16203a" stroke-width="1.4"/>
+<text x="690" y="211" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">0.72</text>
+<text x="0" y="243" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">DeBERTa-v3</text>
+<rect x="190" y="226" width="490" height="24" rx="8" fill="#eef1f6"/>
+<rect x="190" y="226" width="338.1" height="24" rx="8" fill="#c3cbda"/>
+<text x="690" y="243" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">0.69</text>
+<text x="0" y="275" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">GLiClass</text>
+<rect x="190" y="258" width="490" height="24" rx="8" fill="#eef1f6"/>
+<rect x="190" y="258" width="308.7" height="24" rx="8" fill="#c3cbda"/>
+<text x="690" y="275" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">0.63</text>
+<text x="0" y="310" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Average F1 from the paper. 1 is perfect.</text>
+</svg>

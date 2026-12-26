@@ -1,0 +1,41 @@
+<svg viewBox="0 0 344 442" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="gliner-idea-phone-title gliner-idea-phone-desc">
+<title id="gliner-idea-phone-title">Text and labels go in together</title>
+<desc id="gliner-idea-phone-desc">A made-up example. The text, Mia needs blue chairs by Friday, and the labels person, product and date go into one model together. Each piece of text is compared with each label: Mia fits person, blue chairs fits product, Friday fits date.</desc>
+<defs><marker id="gliner-idea-phone-tip" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#48536d"/></marker></defs>
+<path d="M172 130L172 155" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#gliner-idea-phone-tip)"/>
+<path d="M172 214L172 241" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#gliner-idea-phone-tip)"/>
+<rect x="22" y="1" width="300" height="58" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="26.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">The text</text>
+<text x="172.0" y="44.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Mia needs blue chairs by Friday</text>
+<rect x="22" y="72" width="300" height="58" rx="10" fill="#a5d5fb" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="97.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Your labels</text>
+<text x="172.0" y="115.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">person, product, date</text>
+<rect x="22" y="156" width="300" height="58" rx="10" fill="#ffc93f" stroke="#16203a" stroke-width="2"/>
+<text x="172.0" y="181.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">One model</text>
+<text x="172.0" y="199.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">reads both together</text>
+<text x="136.0" y="262" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">person</text>
+<text x="216.0" y="262" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">product</text>
+<text x="296.0" y="262" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">date</text>
+<text x="0" y="299.76" font-size="15" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Mia</text>
+<rect x="99" y="274" width="74" height="38" rx="10" fill="#97e2bd"/>
+<text x="136.0" y="299.76" font-size="14" font-weight="700" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">fits</text>
+<rect x="179" y="274" width="74" height="38" rx="10" fill="#eef1f6"/>
+<text x="216.0" y="299.76" font-size="14" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">no</text>
+<rect x="259" y="274" width="74" height="38" rx="10" fill="#eef1f6"/>
+<text x="296.0" y="299.76" font-size="14" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">no</text>
+<text x="0" y="345.76" font-size="15" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">blue chairs</text>
+<rect x="99" y="320" width="74" height="38" rx="10" fill="#eef1f6"/>
+<text x="136.0" y="345.76" font-size="14" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">no</text>
+<rect x="179" y="320" width="74" height="38" rx="10" fill="#97e2bd"/>
+<text x="216.0" y="345.76" font-size="14" font-weight="700" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">fits</text>
+<rect x="259" y="320" width="74" height="38" rx="10" fill="#eef1f6"/>
+<text x="296.0" y="345.76" font-size="14" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">no</text>
+<text x="0" y="391.76" font-size="15" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Friday</text>
+<rect x="99" y="366" width="74" height="38" rx="10" fill="#eef1f6"/>
+<text x="136.0" y="391.76" font-size="14" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">no</text>
+<rect x="179" y="366" width="74" height="38" rx="10" fill="#eef1f6"/>
+<text x="216.0" y="391.76" font-size="14" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">no</text>
+<rect x="259" y="366" width="74" height="38" rx="10" fill="#97e2bd"/>
+<text x="296.0" y="391.76" font-size="14" font-weight="700" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">fits</text>
+<text x="0" y="434" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Made-up example, drawn by hand</text>
+</svg>

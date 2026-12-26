@@ -11,7 +11,7 @@ export default function Posts() {
     <>
       <header className="head"><h1>Posts</h1><p>Notes on building AI agents and finding out why they fail.</p></header>
       {all.length ? <ul className="shelf">{all.map((p) => (
-        <li key={p.slug} className="coral"><div><h2 className="name"><Link href={`/posts/${p.slug}/`}>{p.title}</Link></h2><p>{p.summary}</p><p className="when"><time dateTime={p.date}>{longDate(p.date!)}</time>, {minutes(p.html)} min read</p></div>
+        <li key={p.slug} className={p.color ?? "coral"}><div><h2 className="name"><Link href={`/posts/${p.slug}/`}>{p.title}</Link></h2><p>{p.summary}</p><p className="when"><time dateTime={p.date}>{longDate(p.date!)}</time>, {minutes(p.html)} min read</p></div>
           {p.pass && <Pegs pass={Number(p.pass)} fail={Number(p.fail)} label={p.picture!} />}</li>
       ))}</ul> : <p className="none">No posts yet. <Link href="/projects/">See my projects</Link> instead.</p>}
     </>
