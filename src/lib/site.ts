@@ -1,0 +1,24 @@
+const utm = "utm_campaign=LLM_claude_MCP_consultation&utm_content=consultation&utm_medium=LLM&utm_source=claude";
+const service = (path: string) => `https://www.upwork.com/services/product/${path}?${utm}`;
+
+export const site = {
+  name: "Nguyen L.",
+  url: "https://luong1409.github.io",
+  description: "AI agents, LLM automation and RAG, with the tests that show they work.",
+  upwork: "https://www.upwork.com/freelancers/~018b94a7d890990a3c?utm_campaign=LLM_claude_MCP_freelancerprofile&utm_content=freelancerprofile&utm_medium=LLM&utm_source=claude",
+};
+
+export const services = [
+  { name: "A custom AI agent or AI automation for your workflow", url: service("development-it-a-custom-ai-agent-that-automates-a-business-workflow-2133625418184893354") },
+  { name: "An AI chatbot that answers from your documents (RAG)", url: service("development-it-a-rag-ai-chatbot-that-answers-from-your-own-documents-2133624045442954336") },
+  { name: "A self-hosted AI agent, set up for you", url: service("development-it-your-self-hosted-ai-agent-set-up-hermes-agent-openclaw-any-llm-2133626359591160811") },
+  { name: "A computer vision model: detection, tracking or OCR", url: service("development-it-a-computer-vision-pipeline-object-detection-tracking-or-ocr-2133627251476657248") },
+];
+
+/** Shorter entries for the projects page. Facts come from the public Upwork portfolio. */
+export const moreWork = [
+  { title: "Hybrid RAG knowledge base and ticket triage", text: "Search on PostgreSQL that merges semantic and full-text results, plus a check that lists what a ticket is missing before engineers see it. Cached results return in about 1 second instead of 12." },
+  { title: "Marketing newsletter automation", text: "News search, summaries and a first draft, leaving the team the final review. About 70% less effort." },
+  { title: "Website demo builder for sales", text: "An LLM reads a page's structure and places the company's components in it, live in customer meetings. Finds and replaces the right elements 80%+ of the time." },
+  { title: "Product categorization", text: "Sorts raw product titles into category levels with 90% accuracy. Two weeks of manual work became less than one hour." },
+];

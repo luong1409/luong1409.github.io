@@ -1,0 +1,47 @@
+# luong1409.github.io
+
+My blog and project pages: AI agents, LLM automation and RAG. It is a static site, built with Next.js and TypeScript, for GitHub Pages.
+
+## Run it
+
+Needs Node 20.9 or newer.
+
+```sh
+npm install
+npm start          # builds, then serves the exported files at http://localhost:4000
+```
+
+- `npm run dev` reloads as you edit.
+- `npm run check` checks every local link, image, font and anchor in `out/`.
+
+Any static file server works too: `python3 -m http.server 4000 --directory out`.
+
+## Add a post
+
+Add one Markdown file to `content/posts/`. The file name becomes the address.
+
+```md
+---
+title: The title
+summary: One or two sentences for the list.
+date: 2026-12-26
+---
+
+The text. {{diagram:four-failures}} places a drawing from content/diagrams.
+```
+
+Projects work the same way in `content/projects/`.
+
+## The demo
+
+The demo page replays recorded runs of a support agent on made-up shop data. It needs no server and no API key. The runs are in `src/demo/runs/`.
+
+## Stack
+
+- **TypeScript, Next.js and React** with `output: "export"`, so every page is a plain file.
+- **Markdown** for posts and projects, so a new post needs no code.
+- **Self-hosted fonts**, so the site loads nothing from other domains.
+
+## Deploy
+
+`.github/workflows/pages.yml` builds, checks and deploys on a push to `main`. In the repository settings, Pages must use "GitHub Actions" as its source.
