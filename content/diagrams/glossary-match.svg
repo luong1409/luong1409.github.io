@@ -1,0 +1,29 @@
+<svg viewBox="0 0 760 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="glossary-match-title glossary-match-desc">
+<title id="glossary-match-title">How the right terms reach the model</title>
+<desc id="glossary-match-desc">The text is cut into single words and pairs of words. Each piece is compared by spelling with every term in the word list. Close matches are kept and the rest dropped. The model translates with the short list that is left.</desc>
+<defs><marker id="glossary-match-tip" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#48536d"/></marker></defs>
+<path d="M191 77L235 77" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#glossary-match-tip)"/>
+<path d="M426 77L470 77" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#glossary-match-tip)"/>
+<path d="M601 77L645 77" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#glossary-match-tip)"/>
+<rect x="1" y="40" width="190" height="74" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="96.0" y="64.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Cut the text</text>
+<text x="96.0" y="82.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">into single words</text>
+<text x="96.0" y="100.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">and pairs of words</text>
+<rect x="236" y="40" width="190" height="74" rx="10" fill="#a5d5fb" stroke="#7d879e" stroke-width="1.4"/>
+<text x="331.0" y="64.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Compare spelling</text>
+<text x="331.0" y="82.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">with every term</text>
+<text x="331.0" y="100.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">in the word list</text>
+<rect x="471" y="40" width="130" height="74" rx="10" fill="#a5d5fb" stroke="#7d879e" stroke-width="1.4"/>
+<text x="536.0" y="64.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Keep close</text>
+<text x="536.0" y="82.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">matches, drop</text>
+<text x="536.0" y="100.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">the rest</text>
+<rect x="646" y="40" width="113" height="74" rx="10" fill="#ffc93f" stroke="#16203a" stroke-width="2"/>
+<text x="702.5" y="64.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Translate</text>
+<text x="702.5" y="82.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">with a short</text>
+<text x="702.5" y="100.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">word list</text>
+<text x="96" y="18" font-size="14" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">“Your class starts”</text>
+<text x="331" y="18" font-size="14" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">“class” finds “class”</text>
+<text x="536" y="18" font-size="14" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">1 term left</text>
+<text x="702" y="18" font-size="14" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">“les”</text>
+<text x="0" y="142" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Sample data: a made-up gym</text>
+</svg>

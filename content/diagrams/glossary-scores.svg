@@ -1,0 +1,22 @@
+<svg viewBox="0 0 760 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="glossary-scores-title glossary-scores-desc">
+<title id="glossary-scores-title">Which translation the judge preferred, in five test cases</title>
+<desc id="glossary-scores-desc">Without a word list the judge preferred Google Translate in 4 of 5 cases and the language model in 1. With a word list it preferred Google Translate in 2 of 5 and the language model in 3.</desc>
+<rect x="0" y="1" width="16" height="16" rx="5" fill="#16203a"/>
+<text x="24" y="14" font-size="14" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Google Translate</text>
+<rect x="160" y="1" width="16" height="16" rx="5" fill="#ffc93f" stroke="#16203a" stroke-width="1.2"/>
+<text x="184" y="14" font-size="14" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Language model</text>
+<text x="0" y="66" font-size="16" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">No word list</text>
+<rect x="170" y="38" width="44" height="44" rx="14" fill="#16203a" stroke="#16203a" stroke-width="1.4"/>
+<rect x="226" y="38" width="44" height="44" rx="14" fill="#16203a" stroke="#16203a" stroke-width="1.4"/>
+<rect x="282" y="38" width="44" height="44" rx="14" fill="#16203a" stroke="#16203a" stroke-width="1.4"/>
+<rect x="338" y="38" width="44" height="44" rx="14" fill="#16203a" stroke="#16203a" stroke-width="1.4"/>
+<rect x="394" y="38" width="44" height="44" rx="14" fill="#ffc93f" stroke="#16203a" stroke-width="1.4"/>
+<text x="456" y="66.16" font-size="16" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">4 to 1</text>
+<text x="0" y="130" font-size="16" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">With a word list</text>
+<rect x="170" y="102" width="44" height="44" rx="14" fill="#16203a" stroke="#16203a" stroke-width="1.4"/>
+<rect x="226" y="102" width="44" height="44" rx="14" fill="#16203a" stroke="#16203a" stroke-width="1.4"/>
+<rect x="282" y="102" width="44" height="44" rx="14" fill="#ffc93f" stroke="#16203a" stroke-width="1.4"/>
+<rect x="338" y="102" width="44" height="44" rx="14" fill="#ffc93f" stroke="#16203a" stroke-width="1.4"/>
+<rect x="394" y="102" width="44" height="44" rx="14" fill="#ffc93f" stroke="#16203a" stroke-width="1.4"/>
+<text x="456" y="130.16" font-size="16" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">2 to 3</text>
+</svg>

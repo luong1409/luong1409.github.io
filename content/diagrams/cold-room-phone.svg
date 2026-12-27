@@ -1,0 +1,30 @@
+<svg viewBox="0 0 344 574" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="cold-room-phone-title cold-room-phone-desc">
+<title id="cold-room-phone-title">One correction, used three days later</title>
+<desc id="cold-room-phone-desc">Sample data from a made-up hotel. On Monday staff report that room 12 is cold, the assistant says to open the closed valve, and staff correct it: the pool team controls that valve. A manager approves the lesson. On Thursday room 31 has no heat, and the assistant says to ask the pool team.</desc>
+<defs><marker id="cold-room-phone-tip" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#48536d"/></marker></defs>
+<path d="M172 199L172 227" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#cold-room-phone-tip)"/>
+<path d="M172 355L172 385" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#cold-room-phone-tip)"/>
+<text x="0" y="14" font-size="16" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Monday</text>
+<rect x="126" y="28" width="218" height="37" rx="14" fill="#a5d5fb"/>
+<text x="140" y="51" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Room 12 is cold.</text>
+<rect x="0" y="75" width="218" height="56" rx="14" fill="#eef1f6"/>
+<text x="14" y="98" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">The heating valve is closed.</text>
+<text x="14" y="117" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Open it.</text>
+<rect x="126" y="141" width="218" height="56" rx="14" fill="#a5d5fb"/>
+<text x="140" y="164" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Don&#x27;t. The pool team</text>
+<text x="140" y="183" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">controls that valve.</text>
+<rect x="52" y="229" width="240" height="126" rx="12" fill="#ffc93f" stroke="#16203a" stroke-width="2"/>
+<text x="66" y="254" font-size="16" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Lesson</text>
+<text x="66" y="277" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Cold room, valve closed:</text>
+<text x="66" y="296" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">ask the pool team.</text>
+<path d="M66 311H278" stroke="#16203a" stroke-width="1"/>
+<text x="66" y="336" font-size="13.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Approved by the manager</text>
+<text x="0" y="405" font-size="16" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Thursday</text>
+<rect x="126" y="419" width="218" height="37" rx="14" fill="#a5d5fb"/>
+<text x="140" y="442" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">No heat in room 31.</text>
+<rect x="0" y="466" width="218" height="75" rx="14" fill="#97e2bd"/>
+<text x="14" y="489" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">The heating valve is closed.</text>
+<text x="14" y="508" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">The pool team controls it,</text>
+<text x="14" y="527" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">so ask them to open it.</text>
+<text x="0" y="565" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Sample data: a made-up hotel</text>
+</svg>

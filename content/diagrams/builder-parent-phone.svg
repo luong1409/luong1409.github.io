@@ -1,0 +1,19 @@
+<svg viewBox="0 0 344 366" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="builder-parent-phone-title builder-parent-phone-desc">
+<title id="builder-parent-phone-title">Which block to remove</title>
+<desc id="builder-parent-phone-desc">Sample data from a made-up shop page. One block holds the line above, Add to basket, the box with the words Gift wrap, and the line below, Product details. Going one level down from that block, towards the words that were found, gives the whole box with its icon. That is the block to remove.</desc>
+<rect x="1" y="1" width="342" height="286" rx="16" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="17" y="27" font-size="14" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">1. The block that holds all three</text>
+<rect x="17" y="41" width="310" height="46" rx="10" fill="#eef1f6" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="69.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Add to basket</text>
+<rect x="17" y="99" width="310" height="108" rx="12" fill="#ffc93f" stroke="#16203a" stroke-width="2"/>
+<text x="31" y="123" font-size="14" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">2. One level down: remove this</text>
+<rect x="31" y="137" width="46" height="54" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="54" y="169" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">icon</text>
+<rect x="89" y="137" width="208" height="54" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="193.0" y="169.4" font-size="15" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Gift wrap, 3 euros</text>
+<rect x="17" y="219" width="310" height="46" rx="10" fill="#eef1f6" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="247.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Product details</text>
+<text x="0" y="312" font-size="14" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">The words found are only part of the box.</text>
+<text x="0" y="332" font-size="14" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">The lines above and below show how big it is.</text>
+<text x="0" y="358" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Sample data: a made-up shop page</text>
+</svg>

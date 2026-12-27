@@ -63,6 +63,33 @@ function Rack() {
   );
 }
 
+const trail = [["Words", "It finds out what “rental” means here."], ["Notes", "A note says: leave out test rows."], ["Tables", "It checks the table, then runs a query."], ["Answer", "It answers and names the note it used."]] as const;
+function Trail() {
+  const [at, setAt] = useState(0);
+  return (
+    <><svg viewBox="0 0 440 210" role="img" aria-label={`Step ${at + 1} of 4: ${trail[at]![1]}`}>
+      <path className="join" d="M110 40H330M110 40V170M330 40V170M110 170H330" fill="none" />
+      {trail.map(([name], i) => { const x = i === 0 || i === 3 ? 110 : 330, y = i < 2 ? 40 : 170; return <g key={name} className={i === at ? "dot on" : "dot"}><rect x={x - 88} y={y - 36} width="176" height="72" rx="24" /><text x={x} y={y + 6} textAnchor="middle">{i + 1}. {name}</text></g>; })}
+    </svg><p className="say" aria-live="polite">{trail[at]![1]}</p><Pick label="Step to the answer" items={trail.map((t) => t[0])} at={at} on={setAt} /></>
+  );
+}
+
+const place = [["The page", "A made-up shop page, copied for the demo."], ["Find", "The model sees the old box and reads its words."], ["Remove", "Code takes out the whole box, icon included."], ["Insert", "The new component goes under the button."]] as const;
+function Place() {
+  const [at, setAt] = useState(0);
+  return (
+    <><svg viewBox="0 0 440 270" role="img" aria-label={`Step ${at + 1} of 4: ${place[at]![1]}`}>
+      <rect className="sheet-bg" x="2" y="2" width="436" height="266" rx="22" /><circle cx="24" cy="24" r="6" /><circle cx="44" cy="24" r="6" /><circle cx="64" cy="24" r="6" />
+      <rect className="pic" x="22" y="48" width="164" height="200" rx="16" /><path className="pot" d="M70 176h68l-10 48H80zM104 176v-50M104 146c-26 0-32-18-32-34 20 0 32 12 32 34zM104 136c26 0 32-18 32-34-20 0-32 12-32 34z" />
+      <text x="206" y="74">Clay pot</text><rect className="buy" x="206" y="90" width="212" height="48" rx="24" /><text className="buy-t" x="312" y="120" textAnchor="middle">Add to basket</text>
+      {at < 2 && <g className={at === 1 ? "old on" : "old"}><rect x="206" y="152" width="212" height="52" rx="12" /><text x="312" y="184" textAnchor="middle">Gift wrap</text></g>}
+      {at === 2 && <rect className="gap" x="206" y="152" width="212" height="52" rx="12" />}
+      {at === 3 && <g className="fresh"><rect x="206" y="152" width="212" height="52" rx="12" /><text x="312" y="184" textAnchor="middle">New component</text></g>}
+      <rect className="line" x="206" y="220" width="190" height="10" rx="5" /><rect className="line" x="206" y="238" width="140" height="10" rx="5" />
+    </svg><p className="say" aria-live="polite">{place[at]![1]}</p><Pick label="Step in the demo builder" items={place.map((t) => t[0])} at={at} on={setAt} /></>
+  );
+}
+
 export function Scene({ slug, map }: { slug: string; map: MiniCase[] }) {
-  return <InView className={`scene ${slug}`}>{slug === "customer-support-agent" ? <Router /> : slug === "firmware-coding-agent" ? <Loop /> : slug === "b2b-lead-research" ? <Sieve /> : slug === "agent-evaluation-demo" ? <Pegs map={map} /> : <Rack />}</InView>;
+  return <InView className={`scene ${slug}`}>{slug === "customer-support-agent" ? <Router /> : slug === "firmware-coding-agent" ? <Loop /> : slug === "b2b-lead-research" ? <Sieve /> : slug === "data-assistant-that-shows-its-work" ? <Trail /> : slug === "website-demo-builder" ? <Place /> : slug === "agent-evaluation-demo" ? <Pegs map={map} /> : <Rack />}</InView>;
 }

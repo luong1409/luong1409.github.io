@@ -1,0 +1,20 @@
+<svg viewBox="0 0 344 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="glossary-match-phone-title glossary-match-phone-desc">
+<title id="glossary-match-phone-title">How the right terms reach the model</title>
+<desc id="glossary-match-phone-desc">The text is cut into single words and pairs of words. Each piece is compared by spelling with every term in the word list. Close matches are kept and the rest dropped. The model translates with the short list that is left.</desc>
+<defs><marker id="glossary-match-phone-tip" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#48536d"/></marker></defs>
+<path d="M172 63L172 88" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#glossary-match-phone-tip)"/>
+<path d="M172 151L172 176" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#glossary-match-phone-tip)"/>
+<path d="M172 239L172 264" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#glossary-match-phone-tip)"/>
+<rect x="22" y="1" width="300" height="62" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="28.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Cut the text</text>
+<text x="172.0" y="46.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">into words and pairs of words</text>
+<rect x="22" y="89" width="300" height="62" rx="10" fill="#a5d5fb" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="116.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Compare spelling</text>
+<text x="172.0" y="134.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">with every term in the word list</text>
+<rect x="22" y="177" width="300" height="62" rx="10" fill="#a5d5fb" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="204.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Keep close matches</text>
+<text x="172.0" y="222.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">and drop the rest</text>
+<rect x="22" y="265" width="300" height="62" rx="10" fill="#ffc93f" stroke="#16203a" stroke-width="2"/>
+<text x="172.0" y="292.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Translate</text>
+<text x="172.0" y="310.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">with a short word list</text>
+</svg>

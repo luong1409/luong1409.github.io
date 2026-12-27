@@ -1,0 +1,21 @@
+<svg viewBox="0 0 344 232" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="builder-results-phone-title builder-results-phone-desc">
+<title id="builder-results-phone-title">How often each step worked</title>
+<desc id="builder-results-phone-desc">On pages that loaded properly: finding the right element worked in over 95 percent, removing the old box in 80 to 90 percent, and inserting the new box in 70 to 80 percent.</desc>
+<text x="0" y="16" font-size="15.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Find the right element</text>
+<text x="344" y="16" font-size="15" font-weight="650" fill="#16203a" text-anchor="end" font-family="'Funnel Sans Variable', system-ui, sans-serif">over 95%</text>
+<rect x="0" y="26" width="344" height="24" rx="8" fill="#eef1f6"/>
+<rect x="0" y="26" width="326.8" height="24" rx="8" fill="#16203a"/>
+<rect x="325.8" y="26" width="17.2" height="24" rx="5" fill="#ffc93f" stroke="#16203a" stroke-width="1.4"/>
+<text x="0" y="82" font-size="15.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Remove the old box</text>
+<text x="344" y="82" font-size="15" font-weight="650" fill="#16203a" text-anchor="end" font-family="'Funnel Sans Variable', system-ui, sans-serif">80 to 90%</text>
+<rect x="0" y="92" width="344" height="24" rx="8" fill="#eef1f6"/>
+<rect x="0" y="92" width="275.2" height="24" rx="8" fill="#16203a"/>
+<rect x="274.2" y="92" width="34.4" height="24" rx="5" fill="#ffc93f" stroke="#16203a" stroke-width="1.4"/>
+<text x="0" y="148" font-size="15.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Insert the new box</text>
+<text x="344" y="148" font-size="15" font-weight="650" fill="#16203a" text-anchor="end" font-family="'Funnel Sans Variable', system-ui, sans-serif">70 to 80%</text>
+<rect x="0" y="158" width="344" height="24" rx="8" fill="#eef1f6"/>
+<rect x="0" y="158" width="240.8" height="24" rx="8" fill="#16203a"/>
+<rect x="239.8" y="158" width="34.4" height="24" rx="5" fill="#ffc93f" stroke="#16203a" stroke-width="1.4"/>
+<text x="0" y="208" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Dark: the low end. Yellow: up to the high end.</text>
+<text x="0" y="227" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Only pages that loaded properly.</text>
+</svg>

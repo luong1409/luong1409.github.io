@@ -1,0 +1,29 @@
+<svg viewBox="0 0 760 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="builder-steps-title builder-steps-desc">
+<title id="builder-steps-title">From a picture of the page to a new box in it</title>
+<desc id="builder-steps-desc">Five steps. Take a picture of the page in desktop and phone size. An AI model reads the picture and finds the box&#x27;s words. The words are matched to the page&#x27;s own code. The old box and its icon are removed. The new one is inserted under the button.</desc>
+<defs><marker id="builder-steps-tip" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#48536d"/></marker></defs>
+<path d="M141 48L154 48" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#builder-steps-tip)"/>
+<path d="M295 48L308 48" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#builder-steps-tip)"/>
+<path d="M449 48L462 48" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#builder-steps-tip)"/>
+<path d="M603 48L616 48" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#builder-steps-tip)"/>
+<rect x="1" y="6" width="140" height="84" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="71.0" y="35.4" font-size="15" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Take a picture</text>
+<text x="71.0" y="53.4" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">desktop and</text>
+<text x="71.0" y="71.4" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">phone size</text>
+<rect x="155" y="6" width="140" height="84" rx="10" fill="#ffc93f" stroke="#16203a" stroke-width="2"/>
+<text x="225.0" y="35.4" font-size="15" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Read it</text>
+<text x="225.0" y="53.4" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">an AI model finds</text>
+<text x="225.0" y="71.4" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">the box&#x27;s words</text>
+<rect x="309" y="6" width="140" height="84" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="379.0" y="35.4" font-size="15" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Match the words</text>
+<text x="379.0" y="53.4" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">to the page&#x27;s</text>
+<text x="379.0" y="71.4" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">own code</text>
+<rect x="463" y="6" width="140" height="84" rx="10" fill="#ffa189" stroke="#7d879e" stroke-width="1.4"/>
+<text x="533.0" y="35.4" font-size="15" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Remove</text>
+<text x="533.0" y="53.4" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">the old box</text>
+<text x="533.0" y="71.4" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">and its icon</text>
+<rect x="617" y="6" width="140" height="84" rx="10" fill="#97e2bd" stroke="#7d879e" stroke-width="1.4"/>
+<text x="687.0" y="35.4" font-size="15" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Insert</text>
+<text x="687.0" y="53.4" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">the new one,</text>
+<text x="687.0" y="71.4" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">under the button</text>
+</svg>

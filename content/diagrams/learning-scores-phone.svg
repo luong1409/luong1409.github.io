@@ -1,0 +1,36 @@
+<svg viewBox="0 0 344 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="learning-scores-phone-title learning-scores-phone-desc">
+<title id="learning-scores-phone-title">Right answers before and after learning</title>
+<desc id="learning-scores-phone-desc">Same kind of problem: 4 of 24 before learning, 22 of 24 after. The same questions in a few words: 2 of 24, then 19 of 24. Questions that look alike but aren&#x27;t: 7 of 8, then 6 of 8. New kinds of problem: 4 of 6, then 3 of 6.</desc>
+<rect x="0" y="1" width="16" height="16" rx="5" fill="#c3cbda"/>
+<text x="24" y="14" font-size="14" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Before learning</text>
+<rect x="150" y="1" width="16" height="16" rx="5" fill="#16203a"/>
+<text x="174" y="14" font-size="14" font-weight="600" fill="#48536d" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">After learning</text>
+<text x="0" y="50" font-size="15.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Same kind of problem</text>
+<rect x="0" y="62" width="272" height="18" rx="6" fill="#eef1f6"/>
+<rect x="0" y="62" width="45.3" height="18" rx="6" fill="#c3cbda"/>
+<text x="282" y="76" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">4 of 24</text>
+<rect x="0" y="86" width="272" height="18" rx="6" fill="#eef1f6"/>
+<rect x="0" y="86" width="249.3" height="18" rx="6" fill="#16203a"/>
+<text x="282" y="100" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">22 of 24</text>
+<text x="0" y="130" font-size="15.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Same, asked in a few words</text>
+<rect x="0" y="142" width="272" height="18" rx="6" fill="#eef1f6"/>
+<rect x="0" y="142" width="22.7" height="18" rx="6" fill="#c3cbda"/>
+<text x="282" y="156" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">2 of 24</text>
+<rect x="0" y="166" width="272" height="18" rx="6" fill="#eef1f6"/>
+<rect x="0" y="166" width="215.3" height="18" rx="6" fill="#16203a"/>
+<text x="282" y="180" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">19 of 24</text>
+<text x="0" y="210" font-size="15.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Looks alike, but isn&#x27;t</text>
+<rect x="0" y="222" width="272" height="18" rx="6" fill="#eef1f6"/>
+<rect x="0" y="222" width="238.0" height="18" rx="6" fill="#c3cbda"/>
+<text x="282" y="236" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">7 of 8</text>
+<rect x="0" y="246" width="272" height="18" rx="6" fill="#eef1f6"/>
+<rect x="0" y="246" width="204.0" height="18" rx="6" fill="#16203a"/>
+<text x="282" y="260" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">6 of 8</text>
+<text x="0" y="290" font-size="15.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">New kind of problem</text>
+<rect x="0" y="302" width="272" height="18" rx="6" fill="#eef1f6"/>
+<rect x="0" y="302" width="181.3" height="18" rx="6" fill="#c3cbda"/>
+<text x="282" y="316" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">4 of 6</text>
+<rect x="0" y="326" width="272" height="18" rx="6" fill="#eef1f6"/>
+<rect x="0" y="326" width="136.0" height="18" rx="6" fill="#16203a"/>
+<text x="282" y="340" font-size="14.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">3 of 6</text>
+</svg>

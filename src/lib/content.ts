@@ -36,4 +36,6 @@ const all = (folder: string) => readdirSync(path.join(root, folder)).filter((f) 
 
 export const posts = () => all("posts").sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
 export const projects = () => all("projects").sort((a, b) => Number(a.order) - Number(b.order));
+/** The five on the home page. The others, marked "kind: more", are linked from "More work". */
+export const mainProjects = () => projects().filter((p) => p.kind !== "more");
 export const longDate = (iso: string) => new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" }).format(new Date(iso));
