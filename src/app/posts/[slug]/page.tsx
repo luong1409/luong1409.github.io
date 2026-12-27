@@ -25,7 +25,7 @@ export default async function Post(props: Props) {
         <nav className="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ol>{headings(p.html).map((h) => <li key={h.id}><a href={`#${h.id}`}>{h.text}</a></li>)}</ol></nav>
         <Body className="prose long" html={p.html} />
       </div>
-      {p.next && <Link className="next" href={p.next}><span>{p.nextLabel ?? "Read next"}</span><strong>{p.nextTitle}</strong></Link>}
+      {p.next && <Link className={`next${p.color === "sun" ? " white" : ""}`} href={p.next}><span>{p.nextLabel ?? "Read next"}</span><strong>{p.nextTitle}</strong></Link>}
     </article>
   );
 }

@@ -1,0 +1,20 @@
+<svg viewBox="0 0 344 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="real-or-guess-phone-title real-or-guess-phone-desc">
+<title id="real-or-guess-phone-title">A guess is shown as a guess</title>
+<desc id="real-or-guess-phone-desc">Sample data from a made-up library. The question is: find books by Tolkein in the east branch. East exists as a branch, so it is used. Tolkein isn&#x27;t a known author, so Tolkien is only suggested.</desc>
+<defs><marker id="real-or-guess-phone-tip" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#48536d"/></marker></defs>
+<path d="M172 62L172 87" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#real-or-guess-phone-tip)"/>
+<rect x="0" y="0" width="344" height="62" rx="14" fill="#a5d5fb"/>
+<text x="172" y="26" font-size="16" font-weight="600" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">“Find books by Tolkein</text>
+<text x="172" y="47" font-size="16" font-weight="600" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">in the east branch”</text>
+<rect x="0" y="89" width="344" height="104" rx="14" fill="#97e2bd"/>
+<text x="14" y="114" font-size="16" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Branch</text>
+<text x="14" y="136" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Asked for: east branch</text>
+<text x="14" y="162" font-size="13.5" font-weight="600" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Exists, so it is used</text>
+<text x="14" y="182" font-size="15.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">East</text>
+<rect x="0" y="203" width="344" height="104" rx="14" fill="#ffc93f"/>
+<text x="14" y="228" font-size="16" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Author</text>
+<text x="14" y="250" font-size="14.5" font-weight="400" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Asked for: Tolkein</text>
+<text x="14" y="276" font-size="13.5" font-weight="600" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Not found, so only suggested</text>
+<text x="14" y="296" font-size="15.5" font-weight="650" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Did you mean Tolkien?</text>
+<text x="172" y="330" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Sample data: a made-up library</text>
+</svg>

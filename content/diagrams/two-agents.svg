@@ -1,0 +1,36 @@
+<svg viewBox="0 0 760 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="two-agents-title two-agents-desc">
+<title id="two-agents-title">A main agent and one specialist</title>
+<desc id="two-agents-desc">The main agent answers simple questions with simple tools. It gives a search to a specialist, which finds the right field, checks that the value exists and returns only the result. The specialist keeps its own notes.</desc>
+<defs><marker id="two-agents-tip" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#48536d"/></marker></defs>
+<path d="M150 60L189 60" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#two-agents-tip)"/>
+<path d="M340 40L419 40" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#two-agents-tip)"/>
+<path d="M265 100L265 157" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#two-agents-tip)"/>
+<rect x="218.0" y="121" width="94" height="18" fill="#ffffff"/>
+<path d="M340 190L379 190" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#two-agents-tip)"/>
+<path d="M520 190L559 190" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#two-agents-tip)"/>
+<path d="M620 150L620 118L310 118L310 101" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#two-agents-tip)"/>
+<rect x="422.5" y="110" width="115" height="18" fill="#ffffff"/>
+<text x="265" y="134" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">a clear task</text>
+<text x="480" y="123" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">only the result</text>
+<rect x="170" y="142" width="590" height="112" rx="14" fill="none" stroke="#7d879e" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="744" y="246" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="end" font-family="'Funnel Sans Variable', system-ui, sans-serif">The specialist keeps its own notes</text>
+<rect x="1" y="25" width="149" height="70" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="75.5" y="56.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Question</text>
+<text x="75.5" y="74.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">in plain words</text>
+<rect x="190" y="25" width="150" height="75" rx="10" fill="#ffc93f" stroke="#16203a" stroke-width="2"/>
+<text x="265.0" y="59.3" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Main agent</text>
+<text x="265.0" y="77.3" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">decides who does it</text>
+<rect x="420" y="14" width="200" height="62" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="520.0" y="41.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Simple tools</text>
+<text x="520.0" y="59.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">one step, no choices</text>
+<rect x="190" y="158" width="150" height="64" rx="10" fill="#a5d5fb" stroke="#7d879e" stroke-width="1.4"/>
+<text x="265.0" y="186.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Specialist</text>
+<text x="265.0" y="204.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">searches only</text>
+<rect x="380" y="158" width="140" height="64" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="450.0" y="186.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Find the field</text>
+<text x="450.0" y="204.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">from a long list</text>
+<rect x="560" y="150" width="184" height="72" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="652.0" y="173.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Check the value</text>
+<text x="652.0" y="191.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">real ones only,</text>
+<text x="652.0" y="209.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">the rest are suggestions</text>
+</svg>

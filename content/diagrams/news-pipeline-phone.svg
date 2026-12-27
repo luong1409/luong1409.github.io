@@ -1,0 +1,24 @@
+<svg viewBox="0 0 344 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="news-pipeline-phone-title news-pipeline-phone-desc">
+<title id="news-pipeline-phone-title">The model reads, code decides</title>
+<desc id="news-pipeline-phone-desc">Trusted sources and a keyword list go to a model that searches and fills in a form for each article. Code then filters by date, role and region, removes repeats by comparing keywords, and the few stories with the best scores are kept.</desc>
+<defs><marker id="news-pipeline-phone-tip" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#48536d"/></marker></defs>
+<path d="M172 61L172 82" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#news-pipeline-phone-tip)"/>
+<path d="M172 143L172 164" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#news-pipeline-phone-tip)"/>
+<path d="M172 225L172 246" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#news-pipeline-phone-tip)"/>
+<path d="M172 307L172 328" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#news-pipeline-phone-tip)"/>
+<rect x="20" y="1" width="304" height="60" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="27.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Trusted sources</text>
+<text x="172.0" y="45.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">and a keyword list</text>
+<rect x="20" y="83" width="304" height="60" rx="10" fill="#a5d5fb" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="109.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Model searches</text>
+<text x="172.0" y="127.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">and fills in a form</text>
+<rect x="20" y="165" width="304" height="60" rx="10" fill="#ffc93f" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="191.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Code filters</text>
+<text x="172.0" y="209.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">date, role, region</text>
+<rect x="20" y="247" width="304" height="60" rx="10" fill="#ffc93f" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="273.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Code removes repeats</text>
+<text x="172.0" y="291.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">compares keywords</text>
+<rect x="20" y="329" width="304" height="60" rx="10" fill="#97e2bd" stroke="#7d879e" stroke-width="1.4"/>
+<text x="172.0" y="355.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">A few stories</text>
+<text x="172.0" y="373.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">best scores first</text>
+</svg>

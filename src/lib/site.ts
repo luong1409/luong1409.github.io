@@ -13,7 +13,7 @@ export const tone: Record<string, string> = { "customer-support-agent": "sky", "
 
 export const offers = [
   ["AI agents", "Assistants that answer questions, call your APIs and take real actions, with a person in the loop where it matters."],
-  ["LLM automation", "Pipelines in Python and n8n for research, content and newsletters. One cut a team's newsletter effort by about 70%."],
+  ["LLM automation", "Pipelines in Python and n8n for research, content and newsletters. One cut a team's newsletter effort by about 70%, by the team's own estimate."],
   ["RAG and search", "Answers grounded in your documents, using semantic and full-text search together on PostgreSQL."],
 ] as const;
 
@@ -27,7 +27,7 @@ export const services = [
 /** Shorter entries for the projects page. Facts come from the public Upwork portfolio. */
 export const moreWork = [
   { num: "12 s to 1 s", title: "Hybrid RAG knowledge base and ticket triage", text: "Search on PostgreSQL that merges semantic and full-text results, plus a check that lists what a ticket is missing before engineers see it. Cached results return in about 1 second instead of 12." },
-  { num: "70%", title: "Marketing newsletter automation", text: "News search, summaries and a first draft, leaving the team the final review. About 70% less effort." },
+  { num: "70%", title: "Marketing newsletter automation", text: "News search, summaries and a first draft, leaving the team the final review. About 70% less effort, by the team's own estimate." },
   { num: "95%+", title: "Website demo builder for sales", text: "An LLM reads a page's structure and places the company's components in it, live in customer meetings. Finds the right place in over 95% of pages that load. Removing works 80-90% of the time, inserting 70-80%." },
   { num: "90%", title: "Product categorization", text: "Sorts raw product titles into category levels with 90% accuracy. Two weeks of manual work became less than one hour." },
 ];
