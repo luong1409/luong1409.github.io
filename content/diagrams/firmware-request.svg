@@ -1,0 +1,57 @@
+<svg viewBox="0 0 760 226" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="firmware-request-title firmware-request-desc">
+<title id="firmware-request-title">How one request travels</title>
+<desc id="firmware-request-desc">The developer types a question. The extension signs in and loads the tool rules. The model decides to answer or to use a tool. A tool call passes a rule check and then a permission check, which may ask the developer. The tool runs and its result goes back to the model. A refused call goes back with the reason. When no more tools are needed, the answer appears, and edits can be undone.</desc>
+<defs><marker id="firmware-request-tip" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#48536d"/></marker></defs>
+<path d="M150 46L199 46" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-request-tip)"/>
+<path d="M350 46L399 46" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-request-tip)"/>
+<path d="M570 46L619 46" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-request-tip)"/>
+<rect x="575.0" y="21" width="38" height="18" fill="#ffffff"/>
+<path d="M485 86L485 139" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-request-tip)"/>
+<rect x="438.0" y="105" width="94" height="18" fill="#ffffff"/>
+<path d="M400 180L351 180" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-request-tip)"/>
+<rect x="360.5" y="155" width="31" height="18" fill="#ffffff"/>
+<path d="M200 180L151 180" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-request-tip)"/>
+<rect x="160.5" y="155" width="31" height="18" fill="#ffffff"/>
+<path d="M75 140L75 113L418 113L418 87" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-request-tip)"/>
+<rect x="124.5" y="105" width="241" height="18" fill="#ffffff"/>
+<path d="M570 180L619 180" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-request-tip)"/>
+<rect x="582.0" y="155" width="24" height="18" fill="#ffffff"/>
+<text x="594" y="34" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">done</text>
+<text x="485" y="118" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">needs a tool</text>
+<text x="376" y="168" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">yes</text>
+<text x="176" y="168" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">yes</text>
+<text x="245" y="118" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">the result goes back to the model</text>
+<text x="594" y="168" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">no</text>
+<rect x="1" y="6" width="149" height="80" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="75.5" y="33.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Question</text>
+<text x="75.5" y="51.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">typed in</text>
+<text x="75.5" y="69.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">the editor</text>
+<rect x="200" y="6" width="150" height="80" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="275.0" y="33.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Get ready</text>
+<text x="275.0" y="51.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">sign in, load</text>
+<text x="275.0" y="69.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">the tool rules</text>
+<rect x="400" y="6" width="170" height="80" rx="10" fill="#ffc93f" stroke="#16203a" stroke-width="2"/>
+<text x="485.0" y="33.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Model decides</text>
+<text x="485.0" y="51.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">answer now,</text>
+<text x="485.0" y="69.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">or use a tool?</text>
+<rect x="620" y="6" width="139" height="80" rx="10" fill="#97e2bd" stroke="#7d879e" stroke-width="1.4"/>
+<text x="689.5" y="33.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Answer</text>
+<text x="689.5" y="51.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">edits can</text>
+<text x="689.5" y="69.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">be undone</text>
+<rect x="400" y="140" width="170" height="80" rx="10" fill="#a5d5fb" stroke="#7d879e" stroke-width="1.4"/>
+<text x="485.0" y="167.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Rule check</text>
+<text x="485.0" y="185.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">may this user</text>
+<text x="485.0" y="203.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">use this tool?</text>
+<rect x="200" y="140" width="150" height="80" rx="10" fill="#a5d5fb" stroke="#7d879e" stroke-width="1.4"/>
+<text x="275.0" y="167.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Permission</text>
+<text x="275.0" y="185.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">ask the developer</text>
+<text x="275.0" y="203.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">if needed</text>
+<rect x="1" y="140" width="149" height="80" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="75.5" y="167.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Run the tool</text>
+<text x="75.5" y="185.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">read, search,</text>
+<text x="75.5" y="203.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">edit or build</text>
+<rect x="620" y="140" width="139" height="80" rx="10" fill="#ffa189" stroke="#7d879e" stroke-width="1.4"/>
+<text x="689.5" y="167.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Refused</text>
+<text x="689.5" y="185.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">the model</text>
+<text x="689.5" y="203.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">is told why</text>
+</svg>

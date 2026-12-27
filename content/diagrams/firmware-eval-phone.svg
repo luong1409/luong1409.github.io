@@ -1,0 +1,31 @@
+<svg viewBox="0 0 344 592" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="firmware-eval-phone-title firmware-eval-phone-desc">
+<title id="firmware-eval-phone-title">The evaluation loop</title>
+<desc id="firmware-eval-phone-desc">25 tasks run twice on each of three agent versions, 150 runs in total. The agent writes C code. In a sealed container the program is run against a fake device, or its calls are checked against the real SDK header. Fixed scripts say pass or fail with a reason. People find the most common cause, fix it and run everything again.</desc>
+<defs><marker id="firmware-eval-phone-tip" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#48536d"/></marker></defs>
+<path d="M180 66L180 91" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-eval-phone-tip)"/>
+<path d="M180 158L180 183" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-eval-phone-tip)"/>
+<path d="M180 370L180 395" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-eval-phone-tip)"/>
+<path d="M180 462L180 487" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-eval-phone-tip)"/>
+<path d="M40 522L12 522L12 126L39 126" fill="none" stroke="#48536d" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#firmware-eval-phone-tip)"/>
+<rect x="28" y="184" width="304" height="186" rx="16" fill="#eef1f6"/>
+<text x="44" y="208" font-size="13.5" font-weight="700" fill="#16203a" text-anchor="start" font-family="'Funnel Sans Variable', system-ui, sans-serif">Sealed container</text>
+<rect x="40" y="1" width="280" height="65" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="180.0" y="30.3" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">25 tasks</text>
+<text x="180.0" y="48.3" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">each twice, on three agent versions</text>
+<rect x="40" y="92" width="280" height="66" rx="10" fill="#ffc93f" stroke="#16203a" stroke-width="2"/>
+<text x="180.0" y="121.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Agent writes C</text>
+<text x="180.0" y="139.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">150 runs in total</text>
+<rect x="44" y="220" width="272" height="62" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="180.0" y="247.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Run it</text>
+<text x="180.0" y="265.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">against a fake device</text>
+<rect x="44" y="294" width="272" height="62" rx="10" fill="#ffffff" stroke="#7d879e" stroke-width="1.4"/>
+<text x="180.0" y="321.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Or check the calls</text>
+<text x="180.0" y="339.8" font-size="13.5" font-weight="400" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">against the SDK headers</text>
+<rect x="40" y="396" width="280" height="66" rx="10" fill="#97e2bd" stroke="#7d879e" stroke-width="1.4"/>
+<text x="180.0" y="425.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Pass or fail</text>
+<text x="180.0" y="443.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">fixed scripts, with a reason</text>
+<rect x="40" y="488" width="280" height="68" rx="10" fill="#a5d5fb" stroke="#7d879e" stroke-width="1.4"/>
+<text x="180.0" y="518.8" font-size="16" font-weight="650" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">People find the cause</text>
+<text x="180.0" y="536.8" font-size="13.5" font-weight="400" fill="#16203a" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">and fix the biggest one</text>
+<text x="180" y="582" font-size="13.5" font-weight="600" fill="#48536d" text-anchor="middle" font-family="'Funnel Sans Variable', system-ui, sans-serif">Then run it all again</text>
+</svg>
