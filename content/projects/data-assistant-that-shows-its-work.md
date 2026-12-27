@@ -32,7 +32,11 @@ A person who has worked there for years knows this. An AI model doesn't. It writ
 
 ## Try it
 
-This is a small copy of the idea with invented data. Pick a question and step through it. The third question has no answer in the data, and the assistant says so.
+This is a copy of the idea with invented data, from a bike hire company that doesn't exist. The map shows the assistant's whole memory: its tables, the company's own words, and the notes.
+
+**How to read it.** Each circle of dots is one database or one list of words. Orange lines join two circles, for example a business word and the table it is counted from. Press a dot, search, or hide a group to look around.
+
+Under the map, pick a question and press "Next step". The map lights up what the assistant looked at, step by step. The third question has no answer in the data, and the assistant says so.
 
 {{try:studio}}
 
@@ -40,7 +44,7 @@ This is a small copy of the idea with invented data. Pick a question and step th
 
 - **The memory.** It holds the tables and their columns, the company's own words, and the notes. Each is a point on the map, and lines show how they connect.
 - **The assistant.** It answers questions with the memory and with read-only access to the data. Read-only means it can look and can't change anything.
-- **A page to look inside.** One side replays saved chats step by step. The other shows the whole memory as a graph, so you can follow where the assistant looked.
+- **A page to look inside.** One side replays saved chats step by step. The other shows the whole memory as a graph that you can search, filter and zoom. The copy above puts the two together, so you can follow where the assistant looked.
 
 ## How it answers, step by step
 
@@ -61,6 +65,8 @@ The memory is a **knowledge graph**: things, and named links between them.
 | Things | databases, tables, columns, lists of terms, business terms, teams |
 | Links | is part of, describes, joins to, is related to, looks after |
 | Saved notes | **facts** (one statement), **lessons** (what went wrong and how to avoid it), **procedures** (steps to follow) |
+
+The sample map above has the same kinds of things and notes, but no teams as dots. Its links have simpler names, such as "is about" and "points to".
 
 A note is attached to the things it is about. The assistant can reach it from its words or from the table.
 

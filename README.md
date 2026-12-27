@@ -38,7 +38,7 @@ Three more things work in both:
 
 - `<div class="short">` around the summary at the top puts it in a box.
 - `<details class="tech"><summary><b>Technical detail</b> Title</summary><div class="inside">` … `</div></details>` folds away a part for technical readers. Leave an empty line before and after the Markdown inside.
-- `{{try:studio}}`, `{{try:word-list}}` and `{{try:labels}}` on a line of their own place an interactive part. They are in `src/components/Studio.tsx` and `src/components/Tries.tsx`, and all their data is made up. Don't put one inside a `<details>`.
+- `{{try:studio}}`, `{{try:word-list}}` and `{{try:labels}}` on a line of their own place an interactive part. They are in `src/components/Studio.tsx` and `src/components/Tries.tsx`, and all their data is made up. `studio` takes the full page width. Its graph is `src/components/Graph.tsx`, the things in it are in `src/lib/memory.ts`, the chats in `src/lib/studio.ts`, and `src/lib/places.ts` works out where each dot goes during the build. Don't put one inside a `<details>`.
 
 ## The demo
 

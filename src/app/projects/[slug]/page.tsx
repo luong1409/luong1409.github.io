@@ -25,7 +25,7 @@ export default async function Project(props: Props) {
   return (
     <article className="case">
       <header className={`top ${tone[p.slug]}`}><div className="txt"><h1>{p.title}</h1><p>{p.summary}</p><p className="res">{p.result}</p></div><Scene slug={p.slug} map={p.kind === "showcase" ? map : []} /></header>
-      <div className={p.diagram ? "read" : "read deep"}>
+      <div className={p.diagram ? "read" : p.html.includes("{{try:studio}}") ? "read deep split" : "read deep"}>
         <Body className="prose" html={p.html} />
         <aside>
           {p.diagram && <div className="plan"><h2>How it fits together</h2><div dangerouslySetInnerHTML={{ __html: diagram(p.diagram) }} />{p.interactive && <p><a href={`/diagrams/${p.interactive}.html`}>Open the interactive diagram</a> (best on a wide screen)</p>}</div>}

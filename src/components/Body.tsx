@@ -1,9 +1,10 @@
 import type { ComponentType } from "react";
+import { places } from "@/lib/places";
 import { Labels, WordList } from "./Tries";
 import { Studio } from "./Studio";
 
 /** What {{try:name}} on a line of its own puts on the page. */
-const tries: Record<string, ComponentType> = { studio: Studio, "word-list": WordList, labels: Labels };
+const tries: Record<string, ComponentType> = { studio: () => <Studio places={places()} />, "word-list": WordList, labels: Labels };
 
 /** The text of a page, with the parts a reader can try set between the paragraphs. */
 export function Body({ html, className }: { html: string; className: string }) {
